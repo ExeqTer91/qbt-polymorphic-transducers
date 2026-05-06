@@ -1,12 +1,15 @@
 # Polymorphic response manifolds in minimal open quantum transducers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20058139.svg)](https://doi.org/10.5281/zenodo.20058139)
+
 Reproducibility package for the Paper 2 computational evidence base.
 
 **Author:** Andrei-Sebastian Ursachi  
 **ORCID:** 0009-0002-6114-5011  
 **Repository:** https://github.com/ExeqTer91/qbt-polymorphic-transducers  
-**Version:** v1.0.0  
-**Date:** 2026-05-06
+**Version:** v1.0.1  
+**Date:** 2026-05-06  
+**DOI:** [10.5281/zenodo.20058139](https://doi.org/10.5281/zenodo.20058139)
 
 ---
 

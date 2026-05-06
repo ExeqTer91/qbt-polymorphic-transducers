@@ -2,10 +2,12 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
 type: software
 title: "Polymorphic response manifolds in minimal open quantum transducers — computational reproducibility package"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-05-06"
 license: MIT
+doi: "10.5281/zenodo.20058139"
 repository-code: "https://github.com/ExeqTer91/qbt-polymorphic-transducers"
+url: "https://doi.org/10.5281/zenodo.20058139"
 authors:
   - family-names: Ursachi
     given-names: Andrei-Sebastian
