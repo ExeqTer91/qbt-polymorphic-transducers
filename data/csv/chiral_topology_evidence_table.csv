@@ -1,0 +1,6 @@
+category,tensor_3d,chain,ring_chi0,ring_chi_pos,ring_chi_neg,controls_total,ring_chi_total,status
+LOCALIZED INTERIOR PEAK,0,0,0,4,0,0,4,EXCLUSIVE to ring chi!=0
+BROAD RESPONSE RIDGE,0,8,0,0,0,8,0,ABSENT from ring chi!=0
+MULTI-PEAK STRUCTURE,0,0,0,11,14,0,25,EXCLUSIVE to ring chi!=0
+MONOTONIC SATURATION,16,8,0,0,0,24,0,ABSENT from ring chi!=0
+NUMERICAL FAILURE,0,0,16,1,2,16,3,SHARED (more common in controls)

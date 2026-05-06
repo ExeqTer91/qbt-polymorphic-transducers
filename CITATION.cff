@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "Polymorphic response manifolds in minimal open quantum transducers — computational reproducibility package"
+version: "1.0.0"
+date-released: "2026-05-06"
+license: MIT
+repository-code: "https://github.com/ExeqTer91/qbt-polymorphic-transducers"
+authors:
+  - family-names: Ursachi
+    given-names: Andrei-Sebastian
+    orcid: "https://orcid.org/0009-0002-6114-5011"
+keywords:
+  - quantum biology
+  - open quantum systems
+  - Lindblad master equation
+  - radical pair mechanism
+  - quantum transduction
+  - morphology classification
+  - response manifolds
+  - chirality
+abstract: >
+  Computational reproducibility package for a study of polymorphic response manifolds
+  in minimal open quantum transducers. Contains all simulation code (Python/NumPy/SciPy),
+  numerical data (NPZ, CSV), and figures for a 1D toy yield-transducer model and two
+  3D-geometry transducer models (Model A tensor-only and Model B helix/ring). Includes
+  strict 1D re-analysis, 2D ratio-space morphology atlas, focused cleanup diagnostics,
+  and a polymorphic response manifold audit.
+references:
+  - type: article
+    title: "Radical-pair mechanism in quantum biology (Paper 1)"
+    authors:
+      - family-names: Ursachi
+        given-names: Andrei-Sebastian
+        orcid: "https://orcid.org/0009-0002-6114-5011"
+    doi: "10.5281/zenodo.20046997"
+    notes: "Related Paper 1 (PCCP radical-pair mechanism)"

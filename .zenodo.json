@@ -1,0 +1,42 @@
+{
+  "title": "Polymorphic response manifolds in minimal open quantum transducers — computational reproducibility package",
+  "description": "Computational reproducibility package for a study of polymorphic response manifolds in minimal open quantum transducers. Contains simulation code (Python 3.11, NumPy, SciPy), numerical data (19 NPZ, 26 CSV), and 25 figures for a 1D toy yield-transducer and two 3D-geometry transducer models (Model A tensor-only, Model B helix/ring). Tracks covered: strict 1D re-analysis, 2D ratio-space morphology atlas, focused cleanup with refined 2D maps, and a polymorphic response manifold audit (742-row master table). All computations are complete and reproducible from existing NPZ data files.",
+  "creators": [
+    {
+      "name": "Ursachi, Andrei-Sebastian",
+      "orcid": "0009-0002-6114-5011",
+      "affiliation": ""
+    }
+  ],
+  "keywords": [
+    "quantum biology",
+    "open quantum systems",
+    "Lindblad master equation",
+    "radical pair mechanism",
+    "quantum transduction",
+    "morphology classification",
+    "response manifolds",
+    "chirality",
+    "helix-ring model",
+    "polymorphic response"
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20046997",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/ExeqTer91/qbt-polymorphic-transducers",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Code is licensed MIT; data and figures are licensed CC-BY-4.0. See LICENSE and LICENSE-DATA in the repository root.",
+  "communities": []
+}

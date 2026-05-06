@@ -1,0 +1,5 @@
+Platform: Linux-6.14.11-x86_64-with-glibc2.40
+Python: 3.11.14 (main, Oct  9 2025, 16:16:55) [GCC 15.2.0]
+Architecture: x86_64
+OS: Linux 6.14.11
+Processor: 
